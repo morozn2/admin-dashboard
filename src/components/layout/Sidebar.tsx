@@ -13,8 +13,8 @@ const menu = [
 export default function Sidebar() {
     return (
         <aside className={s.sidebar}>
-            <div className={s.logo}><b>Dash</b>Stack</div>
-            <nav>
+            <p className={s.logo}><span className={s.logoblue}>Dash</span>Stack</p>
+            <nav className={s.sidebarnav}>
                 {menu.map(({ to, label, icon: Icon }) => (
                     <NavLink
                         key={to}

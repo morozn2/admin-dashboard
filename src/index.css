@@ -19,7 +19,7 @@
 }
 
 body {
-    font-family: 'Nunito', sans-serif;
+    font-family: 'Nunito Sans';
     background: var(--background);
     color: var(--text);
 }
