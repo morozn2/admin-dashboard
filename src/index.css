@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;600;700;800&display=swap');
+
+:root {
+    --primary: #4880FF;
+    --background: #F5F6FA;
+    --surface: #FFFFFF;
+    --text: #202224;
+    --text-dim: #202224a6;
+    --text-white: #FFFFFF;
+    --radius: 14px;
+    --sidebar-w: 240px;
+    --header-h: 70px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Nunito', sans-serif;
+    background: var(--background);
+    color: var(--text);
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
