@@ -1,0 +1,57 @@
+.cardbody {
+    width: 23%;
+    height: 161px;
+    background-color: var(--surface);
+    border-radius: var(--radius);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 16px;
+    box-shadow: 7px 7px 20px -14px var(--shadow);
+    position: relative;
+}
+
+.cardcontent {
+    width: 100%;
+}
+
+.upperstats {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+}
+
+.greytext {
+    color: var(--text-dim);
+    font-weight: var(--semibold);
+}
+
+.totalamount {
+    color: var(--text);
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.uppertext {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.lowerstats {
+    display: flex;
+    flex-direction: row;
+    position: absolute;
+    bottom: 16px;
+    align-items: center;
+    gap: 8px;
+}
+
+.greenpercent {
+    color: var(--green-percent);
+}
+
+.redpercent {
+    color: var(--red-percent);
+}

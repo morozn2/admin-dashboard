@@ -5,11 +5,15 @@
     --background: #f5f6fa;
     --surface: #FFFFFF;
     --text: #202224;
-    --text-dim: #202224a6;
+    --text-dim: #202224ad;
     --text-white: #FFFFFF;
     --radius: 14px;
     --sidebar-w: 240px;
     --header-h: 70px;
+    --semibold: 600;
+    --shadow: #9797975d;
+    --green-percent: #00B69B;
+    --red-percent: #F93C65;
 }
 
 * {
